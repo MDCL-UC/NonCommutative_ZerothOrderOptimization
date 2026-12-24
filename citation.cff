@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite our associated paper."
+title: "MATLAB Code for A Non-Commutative Map Approach to Zeroth-Order Optimization"
+authors:
+  - family-names: "Abdelfattah"
+    given-names: "Hesham"
+  - family-names: "Grushkovskaya"
+    given-names: "Victoria"
+  - family-names: "Eisa"
+    given-names: "Sameh A."
+version: 1.0.0
+date-released: 2026-12-24
+repository-code: "https://github.com/MDCL-UC/NonCommutative_ZerothOrderOptimization"
+license: MIT
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Abdelfattah"
+      given-names: "Hesham"
+    - family-names: "Grushkovskaya"
+      given-names: "Victoria"
+    - family-names: "Eisa"
+      given-names: "Sameh A."
+  title: "A Non-Commutative Map Approach to Zeroth-Order Optimization with Exponential Convergence for Higher-Order Nonquadratic Objectives"
+  year: 2026
