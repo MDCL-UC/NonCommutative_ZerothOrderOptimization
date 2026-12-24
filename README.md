@@ -9,7 +9,7 @@ MATLAB implementation for the paper:
 If you find this code useful in your research, please cite our paper:
 
 ```bibtex
-@article{abdelfattah2026noncommutative,
+@misc{abdelfattah2026noncommutative,
   title   = {A Non-Commutative Map Approach to Zeroth-Order Optimization with Exponential Convergence for Higher-Order Nonquadratic Objectives},
   author  = {Abdelfattah, Hesham and Grushkovskaya, Victoria and Eisa, Sameh A.},
   year    = {2026},
