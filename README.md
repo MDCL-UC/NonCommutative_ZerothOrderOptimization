@@ -58,9 +58,9 @@ NonCommutative_ZerothOrderOptimization/
 | File | Description |
 | :--- | :--- |
 | `tutorial.pdf` (source: `walkthrough.tex`) | Step-by-step tutorial from switching tables to R^n optimization, including worked hand calculations. |
-| `examples/example_1d_m4.m` | 1D quartic (`m = 4`) with nonzero minimum `J(x*) = 2`, compared against the analytical `J^(3)` flow. |
-| `examples/example_1d_m6.m` | 1D sextic (`m = 6`) with nonzero minimum `J(x*) = 4`, compared against the analytical `J^(5)` flow. |
-| `examples/example_2d_m4.m` | 2D coupled quartic (`m = 4`) with order-4 isotropic probing `W_sph` vs. `m = 2` (`I_2`). |
+| `examples/example_1d_m4.m` | 1D  (`m = 4`) with nonzero minimum `J(x*) = 2`, compared against the analytical `J^(3)` flow. |
+| `examples/example_1d_m6.m` | 1D (`m = 6`) with nonzero minimum `J(x*) = 4`, compared against the analytical `J^(5)` flow. |
+| `examples/example_2d_m4.m` | 2D (`m = 4`) with order-4 isotropic probing `W_sph` vs. `m = 2` (`I_2`). |
 
 ### Core MATLAB Functions (`codes/`)
 
