@@ -45,6 +45,7 @@ NonCommutative_ZerothOrderOptimization/
     ├── demo_unknown_m_chebyshev.m
     ├── demo_SIOPT_reversibility_and_spherical_2D.m
     ├── demo_1D_m4_quartic.m
+    ├── demo_1D_m4_convergence_and_zigzag.m
     ├── demo_1D_m6.m
     ├── demo_1D_m8_octic.m
     ├── demo_1D_m10_decic.m
@@ -82,7 +83,7 @@ NonCommutative_ZerothOrderOptimization/
 | `demo_2D_m4_direction_comparison.m` | Figure 6 and Table 2: 2D coupled quartic `J_A(x)` comparing coordinate axes `I_2` vs. isotropic `W_sph`. |
 | `demo_unknown_m_chebyshev.m` | Figure 7: Adaptive unknown-degree optimization (Algorithm 6.1) in 1D (`m*` in `{2, 4, 6, 8}`) and 2D (`J_A + 3`). |
 | `demo_SIOPT_reversibility_and_spherical_2D.m` | Table 2: Nonzero `J* = 5` step-size scaling verification (`m = 4, 6`) and 2D `J_A` consistency checks. |
-| `demo_1D_m4_quartic.m`, `demo_1D_m6.m`, `demo_1D_m8_octic.m`, `demo_1D_m10_decic.m`, `demo_1D_m4_vs_tensor_x4.m`, `demo_2D_m4_coupled_quartic.m` | Standalone per-benchmark scripts for individual scalar and 2D test problems. |
+| `demo_1D_m4_quartic.m`, `demo_1D_m4_convergence_and_zigzag.m`, `demo_1D_m6.m`, `demo_1D_m8_octic.m`, `demo_1D_m10_decic.m`, `demo_1D_m4_vs_tensor_x4.m`, `demo_2D_m4_coupled_quartic.m` | Standalone per-benchmark scripts for individual scalar and 2D test problems. |
 
 ## Quick Start
 
